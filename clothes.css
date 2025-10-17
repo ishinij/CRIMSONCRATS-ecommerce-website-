@@ -1,0 +1,140 @@
+*{
+	margin: 0;
+	padding: 0;
+	font-family: sans-serif;
+}
+.logo{
+	width: 120px;
+	cursor: pointer;
+	font-family:"serif";
+	font-size: 30px;
+	color: white;
+}
+
+.navbar{
+	font-size: 20px;
+	font-weight: 600;
+	width: 85%;
+	margin:auto;
+	padding:35px 0;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+.navbar ul li{
+	list-style: none;
+	display: inline-block;
+	margin: 0 20px;
+	position:relative;
+	
+}
+.navbar ul li a{
+	text-decoration: none;
+	color: white;
+	text-transform: uppercase;
+}
+.navbar ul li::after{
+	content: '';
+	height: 3px;
+	width: 0;
+	background: white;
+	position: absolute;
+	left: 0;
+	bottom: -10px;
+	transition: 0.25s;
+}
+.navbar ul li:hover::after{
+	width: 100%;
+}
+.search {
+    margin-top: 40px;
+    margin-left: 500px;
+}
+
+.searchbar {
+    padding: 10px;
+    border:none;
+	outline: none;
+    border-radius: 20px;
+    width: 500px;
+	height: 25px;
+}
+
+.searchbtn {
+    padding: 15px;
+    background-color: #b82b2b;
+	font-weight: bold;
+	font-size: 15px;
+    color: white;
+    border: 1px solid #b82b2b;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-left: 5px;
+}
+
+.searchbtn:hover {
+    background-color: #6b0606;
+}
+
+.section{
+    
+    background-color:rgb(108, 7, 7) ;
+
+
+}
+.products{
+    padding: 10px 5%;
+    margin-top: 100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+}
+
+
+.products .card{
+    width: 310px;
+    background: white;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 5px;
+    padding: 5px;
+    margin-bottom: 20px;
+}
+.products .card img{
+    height: 350px;
+    width: 100%;
+}
+.products .card .descrip{
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #444141;
+    padding: 20px;
+}
+.products .card .descrip a{
+    color: #444141;
+    text-decoration: none;
+}
+.products .card .descrip a:hover{
+    text-decoration: underline;
+}
+.products .card .box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+.products .card .box .price{
+    color: rgb(177, 0, 0);
+    font-weight: 600;
+}
+.products .card .box a{
+    font-size: 13px;
+    text-decoration: none;
+    color: rgb(177, 0, 0);
+    padding: 10px;
+    font-weight: 600;
+    border: 1px solid rgb(177, 0, 0);
+    border-radius: 40px;
+}
+.products .card .box a:hover{
+    cursor: pointer;
+    background-color: #eed2d2;
+}
